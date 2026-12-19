@@ -29,7 +29,7 @@ No runtime dependencies. Tested with Python 3.10+.
 ## Usage
 
 ```sh
-python -m getoh input.txt
+python3 src/main.py input.txt
 ```
 
 Or from code:
